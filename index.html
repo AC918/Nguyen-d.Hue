@@ -1,0 +1,590 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Triều Đại Nhà Nguyễn Ở Huế (1802–1945)</title>
+  <meta name="description" content="Website giới thiệu Triều đại nhà Nguyễn ở Huế: dòng thời gian, hoàng đế tiêu biểu, di sản kiến trúc, văn hoá cung đình, gallery ảnh và slider." />
+  <link rel="stylesheet" href="assets/css/style.css" />
+  <style>
+    /* mobile menu */
+    #mobileMenu{display:none; position:fixed; top:64px; left:16px; right:16px; z-index:60;
+      background:rgba(248,245,239,.98); border:1px solid rgba(0,0,0,.08); border-radius:18px;
+      padding:12px; box-shadow:0 18px 40px rgba(0,0,0,.18)}
+    #mobileMenu.open{display:block}
+    #mobileMenu a{display:block; padding:10px 12px; border-radius:12px; text-decoration:none; font-weight:650}
+    #mobileMenu a:hover{background:rgba(0,0,0,.06)}
+  </style>
+</head>
+<body>
+
+  <!-- NAV -->
+  <header class="nav">
+    <div class="container inner">
+      <a class="brand" href="#top">
+        <span class="brand-mark" aria-hidden="true"></span>
+        <div>
+          <strong>Nhà Nguyễn ở Huế</strong><br>
+          <span style="font-size:.86rem; color:var(--muted)">1802–1945 • Di sản • Văn hoá</span>
+        </div>
+      </a>
+
+      <nav class="navlinks" aria-label="Điều hướng">
+        <a href="#gioi-thieu">Giới thiệu</a>
+        <a href="#timeline">Dòng thời gian</a>
+        <a href="#hoang-de">Hoàng đế</a>
+        <a href="#di-san">Di sản</a>
+        <a href="#gallery">Trưng bày</a>
+        <a href="#ban-do">Bản đồ</a>
+      </nav>
+
+      <button id="menuBtn" class="btn menu-btn" style="border:1px solid rgba(0,0,0,.12); background:white">
+        ☰ Menu
+      </button>
+    </div>
+    <div id="mobileMenu" class="container" aria-label="Menu di động">
+      <a href="#gioi-thieu">Giới thiệu</a>
+      <a href="#timeline">Dòng thời gian</a>
+      <a href="#hoang-de">Hoàng đế</a>
+      <a href="#di-san">Di sản</a>
+      <a href="#gallery">Trưng bày</a>
+      <a href="#ban-do">Bản đồ</a>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <main id="top" class="hero">
+    <div class="slider" aria-label="Ảnh slide giới thiệu">
+      <div class="slide active"><img src="assets/img/hero-1.jpg" alt="Kinh Thành Huế"></div>
+      <div class="slide"><img src="assets/img/hero-2.jpg" alt="Ngọ Môn"></div>
+      <div class="slide"><img src="assets/img/hero-3.jpg" alt="Điện Thái Hòa"></div>
+      <div class="slide"><img src="assets/img/hero-4.jpg" alt="Hệ thống lăng tẩm"></div>
+
+      <div class="hero-content">
+        <div class="container">
+          <div class="hero-box">
+            <span class="badge">Chủ đề lịch sử • Huế</span>
+            <h1>Triều Đại Nhà Nguyễn Ở Huế<br><span style="color:var(--gold)">(1802–1945)</span></h1>
+            <p>Kinh đô cuối cùng của Việt Nam — kiến trúc cung đình, văn hoá nghi lễ và hệ thống lăng tẩm độc đáo.</p>
+            <div class="hero-actions">
+              <a class="btn btn-primary" href="#di-san">Khám phá di sản →</a>
+              <a class="btn btn-outline" href="#timeline">Xem dòng thời gian</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="slider-ui">
+        <div class="dots" aria-label="Chọn slide">
+          <button class="dot active" aria-label="Slide 1"></button>
+          <button class="dot" aria-label="Slide 2"></button>
+          <button class="dot" aria-label="Slide 3"></button>
+          <button class="dot" aria-label="Slide 4"></button>
+        </div>
+        <div class="arrows">
+          <button class="icon-btn" id="prevSlide" aria-label="Slide trước">‹</button>
+          <button class="icon-btn" id="nextSlide" aria-label="Slide sau">›</button>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <!-- ABOUT -->
+  <section id="gioi-thieu" class="about">
+    <div class="container">
+      <div class="section-title">
+        <div>
+          <h2>Giới thiệu nhanh</h2>
+          <p>Nhà Nguyễn là triều đại phong kiến cuối cùng của Việt Nam, chọn Huế làm kinh đô và để lại quần thể di sản kiến trúc – văn hoá đặc sắc.</p>
+        </div>
+      </div>
+
+      <div class="card">
+        <div style="padding:22px 22px">
+          <p style="margin-top:0">
+            Triều Nguyễn (1802–1945) mở ra giai đoạn Huế trở thành trung tâm quyền lực và văn hoá.
+            Quần thể <strong>Kinh thành – Hoàng thành</strong> cùng <strong>hệ thống lăng tẩm</strong> tạo nên không gian kiến trúc cung đình quy mô lớn,
+            phản ánh tư tưởng quy hoạch, nghi lễ và mỹ thuật của một thời đại.
+          </p>
+          <div class="kpi">
+            <span class="badge">1802: Gia Long lập triều</span>
+            <span class="badge">Kinh đô: Huế</span>
+            <span class="badge">1945: Kết thúc triều đại</span>
+            <span class="badge">Di sản: kiến trúc • văn hoá</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TIMELINE -->
+  <section class="ng-timeline" id="timeline-nguyen">
+  <div class="ngt-container">
+    <div class="ngt-head">
+      <span class="ngt-badge">1802–1945</span>
+      <h2 class="ngt-title">Dòng thời gian Triều Nguyễn ở Huế</h2>
+      <p class="ngt-sub">
+        Timeline chi tiết theo từng giai đoạn: hình thành – khủng hoảng – bảo hộ – kết thúc.
+        Bạn có thể thêm/bớt mốc tùy theo bài thuyết trình hoặc web chung của lớp.
+      </p>
+    </div>
+
+    <!-- GIAI ĐOẠN 1 -->
+    <div class="ngt-group">
+      <h3 class="ngt-group-title">I. Hình thành & củng cố (1802–1847)</h3>
+
+      <div class="ngt-list">
+        <article class="ngt-item">
+          <div class="ngt-dot" aria-hidden="true"></div>
+          <div class="ngt-card">
+            <div class="ngt-year">1802</div>
+            <h4 class="ngt-item-title">Gia Long lên ngôi – thống nhất đất nước</h4>
+            <ul class="ngt-points">
+              <li>Nguyễn Ánh đánh bại Tây Sơn, thống nhất lãnh thổ.</li>
+              <li>Chọn Huế làm kinh đô, định hình trung tâm quyền lực mới.</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="ngt-item">
+          <div class="ngt-dot" aria-hidden="true"></div>
+          <div class="ngt-card">
+            <div class="ngt-year">1804</div>
+            <h4 class="ngt-item-title">Đặt quốc hiệu “Việt Nam”</h4>
+            <ul class="ngt-points">
+              <li>Từng bước chuẩn hóa hệ thống triều chính thống nhất.</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="ngt-item">
+          <div class="ngt-dot" aria-hidden="true"></div>
+          <div class="ngt-card">
+            <div class="ngt-year">1805</div>
+            <h4 class="ngt-item-title">Khởi công xây dựng Kinh thành Huế</h4>
+            <ul class="ngt-points">
+              <li>Quy hoạch theo mô hình thành lũy (Vauban) kết hợp phong thủy.</li>
+              <li>Hình thành trục nghi lễ, cổng – điện – sân chầu theo quy chuẩn.</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="ngt-item">
+          <div class="ngt-dot" aria-hidden="true"></div>
+          <div class="ngt-card">
+            <div class="ngt-year">1820</div>
+            <h4 class="ngt-item-title">Minh Mạng lên ngôi – cải cách mạnh</h4>
+            <ul class="ngt-points">
+              <li>Đẩy mạnh trung ương tập quyền, hoàn chỉnh bộ máy hành chính.</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="ngt-item">
+          <div class="ngt-dot" aria-hidden="true"></div>
+          <div class="ngt-card">
+            <div class="ngt-year">1831–1832</div>
+            <h4 class="ngt-item-title">Cải tổ hành chính toàn quốc</h4>
+            <ul class="ngt-points">
+              <li>Sắp xếp lại đơn vị hành chính, tăng kiểm soát của triều đình.</li>
+              <li>Củng cố mô hình quân chủ tập quyền.</li>
+            </ul>
+          </div>
+        </article>
+      </div>
+    </div>
+
+    <!-- GIAI ĐOẠN 2 -->
+    <div class="ngt-group">
+      <h3 class="ngt-group-title">II. Khủng hoảng & xâm lược (1847–1885)</h3>
+
+      <div class="ngt-list">
+        <article class="ngt-item">
+          <div class="ngt-dot" aria-hidden="true"></div>
+          <div class="ngt-card">
+            <div class="ngt-year">1847</div>
+            <h4 class="ngt-item-title">Tự Đức lên ngôi</h4>
+            <ul class="ngt-points">
+              <li>Thời kỳ dài nhiều biến động, đối diện sức ép phương Tây.</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="ngt-item">
+          <div class="ngt-dot" aria-hidden="true"></div>
+          <div class="ngt-card">
+            <div class="ngt-year">1858</div>
+            <h4 class="ngt-item-title">Pháp nổ súng ở Đà Nẵng</h4>
+            <ul class="ngt-points">
+              <li>Mở đầu quá trình xâm lược, gây khủng hoảng an ninh – kinh tế.</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="ngt-item">
+          <div class="ngt-dot" aria-hidden="true"></div>
+          <div class="ngt-card">
+            <div class="ngt-year">1862</div>
+            <h4 class="ngt-item-title">Hiệp ước Nhâm Tuất</h4>
+            <ul class="ngt-points">
+              <li>Nhượng một phần Nam Kỳ, đánh dấu bước lùi lớn về chủ quyền.</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="ngt-item">
+          <div class="ngt-dot" aria-hidden="true"></div>
+          <div class="ngt-card">
+            <div class="ngt-year">1874</div>
+            <h4 class="ngt-item-title">Hiệp ước Giáp Tuất</h4>
+            <ul class="ngt-points">
+              <li>Vị thế đối ngoại suy giảm, Pháp mở rộng ảnh hưởng.</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="ngt-item">
+          <div class="ngt-dot" aria-hidden="true"></div>
+          <div class="ngt-card">
+            <div class="ngt-year">1883–1884</div>
+            <h4 class="ngt-item-title">Các hiệp ước với Pháp (bảo hộ)</h4>
+            <ul class="ngt-points">
+              <li>Triều đình dần mất quyền tự chủ đối ngoại và quốc phòng.</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="ngt-item">
+          <div class="ngt-dot" aria-hidden="true"></div>
+          <div class="ngt-card">
+            <div class="ngt-year">1885</div>
+            <h4 class="ngt-item-title">Biến cố Kinh đô</h4>
+            <ul class="ngt-points">
+              <li>Huế trở thành tâm điểm biến động; phong trào kháng Pháp lan rộng.</li>
+            </ul>
+          </div>
+        </article>
+      </div>
+    </div>
+
+    <!-- GIAI ĐOẠN 3 -->
+    <div class="ngt-group">
+      <h3 class="ngt-group-title">III. Thời kỳ bảo hộ & chuyển biến (1885–1925)</h3>
+
+      <div class="ngt-list">
+        <article class="ngt-item">
+          <div class="ngt-dot" aria-hidden="true"></div>
+          <div class="ngt-card">
+            <div class="ngt-year">1885–1896</div>
+            <h4 class="ngt-item-title">Phong trào Cần Vương</h4>
+            <ul class="ngt-points">
+              <li>Nhiều cuộc khởi nghĩa diễn ra, thể hiện ý chí chống thực dân.</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="ngt-item">
+          <div class="ngt-dot" aria-hidden="true"></div>
+          <div class="ngt-card">
+            <div class="ngt-year">1907–1908</div>
+            <h4 class="ngt-item-title">Các phong trào cải cách – chống sưu thuế</h4>
+            <ul class="ngt-points">
+              <li>Biến động xã hội, xuất hiện tư tưởng canh tân và đấu tranh mới.</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="ngt-item">
+          <div class="ngt-dot" aria-hidden="true"></div>
+          <div class="ngt-card">
+            <div class="ngt-year">1916</div>
+            <h4 class="ngt-item-title">Khởi nghĩa Duy Tân (tại Trung Kỳ)</h4>
+            <ul class="ngt-points">
+              <li>Một trong những dấu mốc phản kháng nổi bật thời kỳ bảo hộ.</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="ngt-item">
+          <div class="ngt-dot" aria-hidden="true"></div>
+          <div class="ngt-card">
+            <div class="ngt-year">1916–1925</div>
+            <h4 class="ngt-item-title">Thời Khải Định</h4>
+            <ul class="ngt-points">
+              <li>Di sản kiến trúc tiêu biểu: Lăng Khải Định (giao thoa Đông – Tây).</li>
+            </ul>
+          </div>
+        </article>
+      </div>
+    </div>
+
+    <!-- GIAI ĐOẠN 4 -->
+    <div class="ngt-group">
+      <h3 class="ngt-group-title">IV. Kết thúc triều đại (1926–1945)</h3>
+
+      <div class="ngt-list">
+        <article class="ngt-item">
+          <div class="ngt-dot" aria-hidden="true"></div>
+          <div class="ngt-card">
+            <div class="ngt-year">1926</div>
+            <h4 class="ngt-item-title">Bảo Đại lên ngôi</h4>
+            <ul class="ngt-points">
+              <li>Thời kỳ cuối, bối cảnh quốc tế và trong nước biến động mạnh.</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="ngt-item">
+          <div class="ngt-dot" aria-hidden="true"></div>
+          <div class="ngt-card">
+            <div class="ngt-year">1945</div>
+            <h4 class="ngt-item-title">Bảo Đại thoái vị – chấm dứt triều Nguyễn</h4>
+            <ul class="ngt-points">
+              <li>Kết thúc chế độ quân chủ truyền thống, mở sang giai đoạn lịch sử mới.</li>
+            </ul>
+          </div>
+        </article>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+  <!-- EMPERORS -->
+  <section id="hoang-de">
+    <div class="container">
+      <div class="section-title">
+        <div>
+          <h2>Các hoàng đế tiêu biểu</h2>
+        </div>
+      </div>
+
+      <div class="grid grid-5">
+        <article class="card profile">
+          <img src="assets/img/emp-gia-long.jpg" alt="Gia Long">
+          <div class="body">
+            <h3>Gia Long</h3>
+            <p>1802–1820 • Sáng lập triều Nguyễn</p>
+          </div>
+        </article>
+        <article class="card profile">
+          <img src="assets/img/emp-minh-mang.jpg" alt="Minh Mạng">
+          <div class="body">
+            <h3>Minh Mạng</h3>
+            <p>1820–1841 • Cải cách hành chính</p>
+          </div>
+        </article>
+        <article class="card profile">
+          <img src="assets/img/emp-tu-duc.jpg" alt="Tự Đức">
+          <div class="body">
+            <h3>Tự Đức</h3>
+            <p>1847–1883 • Nhiều biến động</p>
+          </div>
+        </article>
+        <article class="card profile">
+          <img src="assets/img/emp-khai-dinh.jpg" alt="Khải Định">
+          <div class="body">
+            <h3>Khải Định</h3>
+            <p>1916–1925 • Kiến trúc pha trộn</p>
+          </div>
+        </article>
+        <article class="card profile">
+          <img src="assets/img/emp-bao-dai.jpg" alt="Bảo Đại">
+          <div class="body">
+            <h3>Bảo Đại</h3>
+            <p>1926–1945 • Vua cuối cùng</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- HERITAGE -->
+  <section id="di-san">
+    <div class="container">
+      <div class="section-title">
+        <div>
+          <h2>Di sản kiến trúc tại Huế</h2>
+        </div>
+      </div>
+
+      <div class="card" style="padding:18px">
+        <div class="feature">
+          <div class="media">
+            <img src="assets/img/heritage-citadel.jpg" alt="Kinh thành Huế">
+          </div>
+          <div class="text">
+            <h3>Kinh thành Huế</h3>
+            <p>Khu thành lũy bao quanh trung tâm Huế, gồm hệ thống tường thành, cổng thành và hào nước.
+              Đây là lớp phòng thủ và cũng là không gian quy hoạch đô thị của kinh đô.</p>
+            <div style="margin-top:14px">
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div style="height:18px"></div>
+
+      <div class="card" style="padding:18px">
+        <div class="feature reverse">
+          <div class="text">
+            <h3>Hoàng thành & Tử Cấm Thành</h3>
+            <p>Trung tâm nghi lễ và triều chính. Nơi đây tập trung cung điện, miếu thờ, sân chầu, trục kiến trúc quan trọng.</p>
+            <div style="margin-top:14px">
+            </div>
+          </div>
+          <div class="media">
+            <img src="assets/img/heritage-imperial.jpg" alt="Hoàng thành">
+          </div>
+        </div>
+      </div>
+
+      <div style="height:18px"></div>
+
+      <div class="card" style="padding:18px">
+        <div class="feature">
+          <div class="media">
+            <img src="assets/img/heritage-tombs.jpg" alt="Lăng tẩm nhà Nguyễn">
+          </div>
+          <div class="text">
+            <h3>Hệ thống lăng tẩm</h3>
+            <p>Mỗi lăng là một “tổng thể” gồm cảnh quan – kiến trúc – biểu tượng, phản ánh tư tưởng, gu thẩm mỹ và bối cảnh thời đại của từng vị vua.</p>
+             </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CULTURE -->
+<section class="royal-culture" id="van-hoa-cung-dinh">
+  <div class="rc-container">
+    <div class="rc-head">
+      <span class="rc-badge">Tinh hoa • Nghi lễ • Nghệ thuật</span>
+      <h2 class="rc-title">Văn hoá cung đình Huế</h2>
+      <p class="rc-subtitle">
+        Tinh hoa nghệ thuật và nghi lễ triều Nguyễn — nơi kiến trúc, âm nhạc và quy chuẩn nghi thức
+        tạo nên một không gian quyền lực trang nghiêm nhưng giàu thẩm mỹ.
+      </p>
+    </div>
+
+    <div class="rc-body">
+      <p class="rc-lead">
+        Văn hóa cung đình triều Nguyễn là sự kết hợp giữa nghệ thuật, nghi lễ, kiến trúc và triết lý phong thủy phương Đông.
+        Không gian cung đình không chỉ là nơi điều hành triều chính mà còn là trung tâm của những giá trị văn hóa tinh hoa bậc nhất thời bấy giờ.
+        Các nghi lễ triều đình, âm nhạc cung đình và trang phục hoàng gia được xây dựng theo hệ thống nghi thức chặt chẽ, thể hiện trật tự quyền lực và sự tôn nghiêm của vương triều.
+      </p>
+
+      <div class="rc-grid">
+        <article class="rc-card">
+          <div class="rc-icon" aria-hidden="true">🎵</div>
+          <h3 class="rc-card-title">Nhã nhạc cung đình Huế</h3>
+          <p class="rc-card-text">
+            Âm nhạc trang trọng được trình diễn trong các nghi lễ lớn của triều đình.
+            Là biểu tượng cho sự chuẩn mực và tinh tế của nghệ thuật cung đình.
+          </p>
+          <div class="rc-note">
+            <span class="rc-pill">Nghi lễ</span>
+            <span class="rc-pill">Âm nhạc</span>
+          </div>
+        </article>
+
+        <article class="rc-card">
+          <div class="rc-icon" aria-hidden="true">👑</div>
+          <h3 class="rc-card-title">Nghi lễ triều đình</h3>
+          <p class="rc-card-text">
+            Tế Nam Giao, lễ đại triều, lễ đăng quang… đều tuân theo quy định nghiêm ngặt,
+            phản ánh tư tưởng Nho giáo và trật tự quân chủ.
+          </p>
+          <div class="rc-note">
+            <span class="rc-pill">Nghi thức</span>
+            <span class="rc-pill">Tôn nghiêm</span>
+          </div>
+        </article>
+
+        <article class="rc-card">
+          <div class="rc-icon" aria-hidden="true">👘</div>
+          <h3 class="rc-card-title">Trang phục hoàng gia</h3>
+          <p class="rc-card-text">
+            Màu sắc, hoa văn, biểu tượng rồng – phượng thể hiện cấp bậc và quyền lực.
+            Mỗi chi tiết đều mang ý nghĩa biểu tượng riêng trong văn hoá cung đình.
+          </p>
+          <div class="rc-note">
+            <span class="rc-pill">Biểu tượng</span>
+            <span class="rc-pill">Mỹ thuật</span>
+          </div>
+        </article>
+
+        <article class="rc-card">
+          <div class="rc-icon" aria-hidden="true">🧭</div>
+          <h3 class="rc-card-title">Phong thuỷ & kiến trúc</h3>
+          <p class="rc-card-text">
+            Trục thần đạo, thế đất, sông núi và bố cục cung điện – lăng tẩm được sắp đặt hài hòa,
+            thể hiện triết lý “Thiên – Địa – Nhân”.
+          </p>
+          <div class="rc-note">
+            <span class="rc-pill">Phong thuỷ</span>
+            <span class="rc-pill">Quy hoạch</span>
+          </div>
+        </article>
+      </div>
+    </div>
+  </div>
+</section>
+
+  <!-- GALLERY -->
+  <section id="gallery">
+    <div class="container">
+      <div class="section-title">
+        <div>
+          <h2>Trưng bày ảnh (bấm để phóng to)</h2>
+        </div>
+      </div>
+
+      <div class="gallery" aria-label="Bộ ảnh gallery">
+        <img data-lightbox src="assets/img/gallery-01.jpg" data-full="assets/img/gallery-01.jpg" alt="Gallery 01">
+        <img data-lightbox src="assets/img/gallery-02.jpg" data-full="assets/img/gallery-02.jpg" alt="Gallery 02">
+        <img data-lightbox src="assets/img/gallery-03.jpg" data-full="assets/img/gallery-03.jpg" alt="Gallery 03">
+        <img data-lightbox src="assets/img/gallery-04.jpg" data-full="assets/img/gallery-04.jpg" alt="Gallery 04">
+        <img data-lightbox src="assets/img/gallery-05.jpg" data-full="assets/img/gallery-05.jpg" alt="Gallery 05">
+        <img data-lightbox src="assets/img/gallery-06.jpg" data-full="assets/img/gallery-06.jpg" alt="Gallery 06">
+        <img data-lightbox src="assets/img/gallery-07.jpg" data-full="assets/img/gallery-07.jpg" alt="Gallery 07">
+        <img data-lightbox src="assets/img/gallery-08.jpg" data-full="assets/img/gallery-08.jpg" alt="Gallery 08">
+        <img data-lightbox src="assets/img/gallery-09.jpg" data-full="assets/img/gallery-09.jpg" alt="Gallery 09">
+        <img data-lightbox src="assets/img/gallery-10.jpg" data-full="assets/img/gallery-10.jpg" alt="Gallery 10">
+      </div>
+
+      <div id="lightbox" class="modal" role="dialog" aria-modal="true" aria-label="Phóng to ảnh">
+        <button id="lightboxClose" class="close" aria-label="Đóng">✕</button>
+        <img id="lightboxImg" src="" alt="">
+      </div>
+    </div>
+  </section>
+
+  <!-- MAP -->
+  <section id="ban-do">
+    <div class="container">
+      <div class="section-title">
+        <div>
+          <h2>Bản đồ</h2>
+        </div>
+      </div>
+
+      <div class="mapwrap">
+        <iframe
+          title="Bản đồ Đại Nội Huế"
+          src="https://www.google.com/maps?q=%C4%90%E1%BA%A1i%20N%E1%BB%99i%20Hu%E1%BA%BF&output=embed"
+          width="100%" height="420" style="border:0" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="container">
+      <div style="margin-top:18px" class="fine">© 2026 • Triều đại nhà Nguyễn ở Huế</div>
+    </div>
+  </footer>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
